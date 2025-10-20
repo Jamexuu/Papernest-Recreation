@@ -1,0 +1,23 @@
+@font-face {
+    font-family: 'Gilroy-Bold';
+    src: url('assets/fonts/Gilroy-Bold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Gilroy-Medium';
+    src: url('assets/fonts/Gilroy-Medium.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Gilroy-Regular';
+    src: url('assets/fonts/Gilroy-Regular.ttf') format('truetype');
+}
+:root {
+    --primary-color: #FAC102;
+    --secondary-color: #11B8CE;
+    --button-color: #ED1D7F;
+    --text-color: #545454;
+    --bold-font: 'Gilroy-Bold', sans-serif;
+    --medium-font: 'Gilroy-Medium', sans-serif;
+    --regular-font: 'Gilroy-Regular', sans-serif;
+}
